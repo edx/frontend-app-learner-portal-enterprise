@@ -1075,8 +1075,8 @@ export interface components {
       enable_learner_portal_sidebar_message: boolean;
       learner_portal_sidebar_content?: string | null;
       enable_pathways: boolean;
-      enable_credit_and_industry_pathways: boolean;
       enable_programs: boolean;
+      enable_credit_and_industry_pathways: boolean;
       enable_demo_data_for_analytics_and_lpr: boolean;
       enable_academies: boolean;
       enable_one_academy: boolean;
@@ -2544,10 +2544,6 @@ export interface components {
       subscription_plan?: components["schemas"]["SubscriptionPlan"] | null;
       /** @default false */
       show_expiration_notifications?: boolean;
-      /** @description Map of catalog UUID to list of subscription licenses covering that catalog. */
-      licenses_by_catalog?: Record<string, components["schemas"]["SubscriptionLicense"][]>;
-      /** @description Schema version for the subscription licenses payload ('v1' or 'v2'). */
-      license_schema_version?: string;
     };
     /** @description Response serializer representing aggregates about the policy and related objects. */
     SubsidyAccessPolicyAggregates: {
